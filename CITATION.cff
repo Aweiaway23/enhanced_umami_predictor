@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when using this repository."
+title: "Crucian carp potential umami peptide random forest analysis"
+type: software
+version: 1.0.0
+date-released: 2026-07-23
+authors:
+  - family-names: Wang
+    given-names: Wei
+  - family-names: Duan
+    given-names: Xiaojin
+  - family-names: Liu
+    given-names: Jiayi
+  - family-names: Li
+    given-names: Shuang
+  - family-names: Wu
+    given-names: Jinhong
+  - family-names: Wang
+    given-names: Faxiang
+  - family-names: Liu
+    given-names: Yongle
+  - family-names: Li
+    given-names: Xianghong
+preferred-citation:
+  type: article
+  title: "High-confidence discovery of potential umami peptides from crucian carp (Carassius auratus) muscle proteins using an integrated peptidomics–bioinformatics framework"
+  authors:
+    - family-names: Wang
+      given-names: Wei
+    - family-names: Duan
+      given-names: Xiaojin
+    - family-names: Liu
+      given-names: Jiayi
+    - family-names: Li
+      given-names: Shuang
+    - family-names: Wu
+      given-names: Jinhong
+    - family-names: Wang
+      given-names: Faxiang
+    - family-names: Liu
+      given-names: Yongle
+    - family-names: Li
+      given-names: Xianghong
+  journal: "Food Research International"

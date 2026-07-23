@@ -1,0 +1,3 @@
+-r requirements.txt
+setuptools>=68
+pytest==9.0.2

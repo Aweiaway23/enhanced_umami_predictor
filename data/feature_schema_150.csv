@@ -1,0 +1,151 @@
+Column_order,Feature,Group,Exact_definition
+1,length,basic,L
+2,freq_A,amino_acid_composition,count(A)/L
+3,freq_R,amino_acid_composition,count(R)/L
+4,freq_N,amino_acid_composition,count(N)/L
+5,freq_D,amino_acid_composition,count(D)/L
+6,freq_C,amino_acid_composition,count(C)/L
+7,freq_Q,amino_acid_composition,count(Q)/L
+8,freq_E,amino_acid_composition,count(E)/L
+9,freq_G,amino_acid_composition,count(G)/L
+10,freq_H,amino_acid_composition,count(H)/L
+11,freq_I,amino_acid_composition,count(I)/L
+12,freq_L,amino_acid_composition,count(L)/L
+13,freq_K,amino_acid_composition,count(K)/L
+14,freq_M,amino_acid_composition,count(M)/L
+15,freq_F,amino_acid_composition,count(F)/L
+16,freq_P,amino_acid_composition,count(P)/L
+17,freq_S,amino_acid_composition,count(S)/L
+18,freq_T,amino_acid_composition,count(T)/L
+19,freq_W,amino_acid_composition,count(W)/L
+20,freq_Y,amino_acid_composition,count(Y)/L
+21,freq_V,amino_acid_composition,count(V)/L
+22,acidic_frequency,acidic_charge,[count(D)+count(E)]/L
+23,acidic_count,acidic_charge,count(D)+count(E)
+24,n_term_acidic,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+25,c_term_acidic,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+26,n_term_basic,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+27,c_term_basic,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+28,n_term_polar_uncharged,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+29,c_term_polar_uncharged,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+30,n_term_polar_aromatic,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+31,c_term_polar_aromatic,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+32,n_term_nonpolar_aromatic,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+33,c_term_nonpolar_aromatic,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+34,n_term_nonpolar_aliphatic,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+35,c_term_nonpolar_aliphatic,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+36,n_term_special,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+37,c_term_special,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+38,n_term_bitter,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+39,c_term_bitter,terminal_class,binary first-matching class indicator; class order documented in FEATURE_FORMULAS.md
+40,net_charge,acidic_charge,[count(R)+count(K)+count(H)]-[count(D)+count(E)]
+41,charge_density,acidic_charge,net_charge/L
+42,charge_balance,acidic_charge,net_charge/[count(R)+count(K)+count(H)+count(D)+count(E)+1e-6]
+43,avg_hydrophobicity,hydrophobicity,see FEATURE_FORMULAS.md
+44,hydrophobicity_std,hydrophobicity,see FEATURE_FORMULAS.md
+45,hydro_N_term,hydrophobicity,see FEATURE_FORMULAS.md
+46,hydro_C_term,hydrophobicity,see FEATURE_FORMULAS.md
+47,hydro_moment,hydrophobicity,see FEATURE_FORMULAS.md
+48,umami_di_EE_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+49,umami_di_EE_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+50,umami_di_ED_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+51,umami_di_ED_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+52,umami_di_DE_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+53,umami_di_DE_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+54,umami_di_DD_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+55,umami_di_DD_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+56,umami_di_EG_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+57,umami_di_EG_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+58,umami_di_GE_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+59,umami_di_GE_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+60,umami_di_EA_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+61,umami_di_EA_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+62,umami_di_AE_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+63,umami_di_AE_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+64,umami_di_EK_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+65,umami_di_EK_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+66,umami_di_KE_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+67,umami_di_KE_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+68,umami_di_ES_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+69,umami_di_ES_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+70,umami_di_SE_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+71,umami_di_SE_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+72,umami_di_EP_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+73,umami_di_EP_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+74,umami_di_PE_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+75,umami_di_PE_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+76,umami_di_EV_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+77,umami_di_EV_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+78,umami_di_VE_count,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+79,umami_di_VE_freq,umami_dipeptide,"count or count/max(1,L-1), as indicated by suffix"
+80,umami_dipeptide_score,umami_dipeptide,"weighted sum: 2*(EE,ED,DE)+1.5*(DD,EG,GE)+1*(other listed umami dipeptides)"
+81,bitter_di_FF_count,bitter_dipeptide,non-overlapping substring count
+82,bitter_di_LL_count,bitter_dipeptide,non-overlapping substring count
+83,bitter_di_VV_count,bitter_dipeptide,non-overlapping substring count
+84,bitter_di_II_count,bitter_dipeptide,non-overlapping substring count
+85,bitter_di_PP_count,bitter_dipeptide,non-overlapping substring count
+86,bitter_di_FL_count,bitter_dipeptide,non-overlapping substring count
+87,bitter_di_LF_count,bitter_dipeptide,non-overlapping substring count
+88,bitter_di_FP_count,bitter_dipeptide,non-overlapping substring count
+89,bitter_di_PF_count,bitter_dipeptide,non-overlapping substring count
+90,bitter_di_YF_count,bitter_dipeptide,non-overlapping substring count
+91,bitter_di_FY_count,bitter_dipeptide,non-overlapping substring count
+92,bitter_di_YW_count,bitter_dipeptide,non-overlapping substring count
+93,bitter_di_WY_count,bitter_dipeptide,non-overlapping substring count
+94,bitter_di_LP_count,bitter_dipeptide,non-overlapping substring count
+95,bitter_di_PL_count,bitter_dipeptide,non-overlapping substring count
+96,bitter_di_IP_count,bitter_dipeptide,non-overlapping substring count
+97,bitter_di_PI_count,bitter_dipeptide,non-overlapping substring count
+98,bitter_dipeptide_score,bitter_dipeptide,sum of listed bitter-dipeptide counts
+99,umami_bitter_ratio,taste_composite,(umami_dipeptide_score+1e-6)/(bitter_dipeptide_score+1e-6)
+100,aromatic_frequency,composition_group,see FEATURE_FORMULAS.md
+101,aromatic_count,composition_group,see FEATURE_FORMULAS.md
+102,max_acidic_streak,acidic_position,maximum consecutive run length of D/E
+103,acidic_position_score,acidic_position,sum piecewise weights: N=3.0; C=2.0; positions 1-2=1.5; positions L-3 to L-2=1.2; other=1.0 for D/E
+104,molecular_weight,physicochemical,sum(free amino-acid MW)-18.02*(L-1)
+105,estimated_pI,physicochemical,heuristic piecewise formula documented in FEATURE_FORMULAS.md
+106,aa_diversity,basic,number of distinct residues/L
+107,bitter_aa_frequency,composition_group,see FEATURE_FORMULAS.md
+108,gly_pro_frequency,composition_group,see FEATURE_FORMULAS.md
+109,n_term_aa_A,terminal_identity,1 if N-terminal residue is A else 0
+110,n_term_aa_C,terminal_identity,1 if N-terminal residue is C else 0
+111,n_term_aa_D,terminal_identity,1 if N-terminal residue is D else 0
+112,n_term_aa_E,terminal_identity,1 if N-terminal residue is E else 0
+113,n_term_aa_F,terminal_identity,1 if N-terminal residue is F else 0
+114,n_term_aa_G,terminal_identity,1 if N-terminal residue is G else 0
+115,n_term_aa_H,terminal_identity,1 if N-terminal residue is H else 0
+116,n_term_aa_I,terminal_identity,1 if N-terminal residue is I else 0
+117,n_term_aa_K,terminal_identity,1 if N-terminal residue is K else 0
+118,n_term_aa_L,terminal_identity,1 if N-terminal residue is L else 0
+119,n_term_aa_M,terminal_identity,1 if N-terminal residue is M else 0
+120,n_term_aa_N,terminal_identity,1 if N-terminal residue is N else 0
+121,n_term_aa_P,terminal_identity,1 if N-terminal residue is P else 0
+122,n_term_aa_R,terminal_identity,1 if N-terminal residue is R else 0
+123,n_term_aa_S,terminal_identity,1 if N-terminal residue is S else 0
+124,n_term_aa_T,terminal_identity,1 if N-terminal residue is T else 0
+125,n_term_aa_V,terminal_identity,1 if N-terminal residue is V else 0
+126,n_term_aa_W,terminal_identity,1 if N-terminal residue is W else 0
+127,n_term_aa_Y,terminal_identity,1 if N-terminal residue is Y else 0
+128,c_term_aa_A,terminal_identity,1 if C-terminal residue is A else 0
+129,c_term_aa_C,terminal_identity,1 if C-terminal residue is C else 0
+130,c_term_aa_D,terminal_identity,1 if C-terminal residue is D else 0
+131,c_term_aa_E,terminal_identity,1 if C-terminal residue is E else 0
+132,c_term_aa_F,terminal_identity,1 if C-terminal residue is F else 0
+133,c_term_aa_G,terminal_identity,1 if C-terminal residue is G else 0
+134,c_term_aa_H,terminal_identity,1 if C-terminal residue is H else 0
+135,c_term_aa_I,terminal_identity,1 if C-terminal residue is I else 0
+136,c_term_aa_K,terminal_identity,1 if C-terminal residue is K else 0
+137,c_term_aa_L,terminal_identity,1 if C-terminal residue is L else 0
+138,c_term_aa_M,terminal_identity,1 if C-terminal residue is M else 0
+139,c_term_aa_N,terminal_identity,1 if C-terminal residue is N else 0
+140,c_term_aa_P,terminal_identity,1 if C-terminal residue is P else 0
+141,c_term_aa_Q,terminal_identity,1 if C-terminal residue is Q else 0
+142,c_term_aa_R,terminal_identity,1 if C-terminal residue is R else 0
+143,c_term_aa_S,terminal_identity,1 if C-terminal residue is S else 0
+144,c_term_aa_T,terminal_identity,1 if C-terminal residue is T else 0
+145,c_term_aa_V,terminal_identity,1 if C-terminal residue is V else 0
+146,c_term_aa_W,terminal_identity,1 if C-terminal residue is W else 0
+147,c_term_aa_Y,terminal_identity,1 if C-terminal residue is Y else 0
+148,length_category_long,length_category,1 if L>=11 else 0
+149,length_category_medium,length_category,1 if 6<=L<=10 else 0
+150,length_category_short,length_category,1 if L<=5 else 0

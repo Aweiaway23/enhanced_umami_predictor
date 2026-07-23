@@ -1,0 +1,42 @@
+ID,Sequence,Length,Negative_type,Description,Max_similarity_to_positive
+1,FFVAPFPEVFGK,12,reported_bitter_or_non_umami,Reported bitter or non-umami peptide,0.1666666666666666
+2,YPFPGPIPN,9,reported_bitter_or_non_umami,Reported bitter or non-umami peptide,0.2222222222222222
+3,LPQNIPPLTQ,10,reported_bitter_or_non_umami,Reported bitter or non-umami peptide,0.1
+4,FALPQYLK,8,reported_bitter_or_non_umami,Reported bitter or non-umami peptide,0.25
+5,SKVLPVPQK,9,reported_bitter_or_non_umami,Reported bitter or non-umami peptide,0.2222222222222222
+6,WSLAY,5,reported_bitter_or_non_umami,Reported bitter or non-umami peptide,0.2
+7,LSLAY,5,reported_bitter_or_non_umami,Reported bitter or non-umami peptide,0.2
+8,RGPRGRP,7,reported_bitter_or_non_umami,Reported bitter or non-umami peptide,0.1428571428571428
+9,GPRGP,5,reported_bitter_or_non_umami,Reported bitter or non-umami peptide,0.2
+10,KKKKK,5,designed_homopolymer_control,Designed homopolymeric control sequence,0.2
+11,RRRRR,5,designed_homopolymer_control,Designed homopolymeric control sequence,0.2
+12,PPPPP,5,designed_homopolymer_control,Designed homopolymeric control sequence,0.2
+13,LLLLL,5,designed_homopolymer_control,Designed homopolymeric control sequence,0.2
+14,KWKLFKK,7,reported_antimicrobial_or_bitter,Reported antimicrobial or bitter peptide,0.1428571428571428
+15,FLGALFK,7,reported_antimicrobial_or_bitter,Reported antimicrobial or bitter peptide,0.1428571428571428
+16,KKKEEE,6,designed_charge_composition_control,Designed charge- or composition-extreme control sequence,0.3333333333333333
+17,RRRDDD,6,designed_charge_composition_control,Designed charge- or composition-extreme control sequence,0.5
+18,PPPGPPP,7,designed_charge_composition_control,Designed charge- or composition-extreme control sequence,0.2857142857142857
+19,DDDSSS,6,designed_charge_composition_control,Designed charge- or composition-extreme control sequence,0.1666666666666666
+20,GAVLI,5,designed_composition_control,Designed composition-based control sequence,0.2
+21,SAPTL,5,designed_composition_control,Designed composition-based control sequence,0.2
+22,TPSGA,5,designed_composition_control,Designed composition-based control sequence,0.2
+23,LGVAS,5,designed_composition_control,Designed composition-based control sequence,0.2
+24,VLSAG,5,designed_composition_control,Designed composition-based control sequence,0.0
+25,VGPAGPR,7,designed_composition_control,Designed composition-based control sequence,0.1428571428571428
+26,AGPAGPR,7,designed_composition_control,Designed composition-based control sequence,0.1428571428571428
+27,GPVGPR,6,designed_composition_control,Designed composition-based control sequence,0.3333333333333333
+28,VRPTPLP,7,designed_composition_control,Designed composition-based control sequence,0.1428571428571428
+29,PGPGPG,6,designed_composition_control,Designed composition-based control sequence,0.3333333333333333
+30,MKWVTFISLL,10,selected_protein_fragment_control,Selected protein-fragment control sequence,0.2
+31,DAHKSEVAHR,10,selected_protein_fragment_control,Selected protein-fragment control sequence,0.2
+32,YLYEIARRHP,10,selected_protein_fragment_control,Selected protein-fragment control sequence,0.2
+33,CCCCCC,6,designed_homopolymer_control,Designed homopolymeric control sequence,0.3333333333333333
+34,MMMMMM,6,designed_homopolymer_control,Designed homopolymeric control sequence,0.0
+35,WWWWWW,6,designed_homopolymer_control,Designed homopolymeric control sequence,0.0
+36,KLNSVTP,7,designed_nonacidic_control,Designed non-acidic control sequence,0.1428571428571428
+37,RTQMKPL,7,designed_nonacidic_control,Designed non-acidic control sequence,0.1428571428571428
+38,SYTNRQK,7,designed_nonacidic_control,Designed non-acidic control sequence,0.1428571428571428
+39,KKKRRRHHH,9,designed_polybasic_control,Designed polybasic control sequence,0.2222222222222222
+40,RRRKKKHHH,9,designed_polybasic_control,Designed polybasic control sequence,0.1111111111111111
+41,HHHRRRKKK,9,designed_polybasic_control,Designed polybasic control sequence,0.2222222222222222

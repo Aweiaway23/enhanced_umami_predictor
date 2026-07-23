@@ -1,0 +1,69 @@
+{
+  "training_samples": 142,
+  "positive_training_samples": 101,
+  "negative_training_samples": 41,
+  "feature_count": 150,
+  "cross_validation": {
+    "ROC-AUC": {
+      "mean": 0.9487929894179892,
+      "population_sd": 0.039137995164339835,
+      "reported_mean_3dp": 0.949,
+      "reported_population_sd_3dp": 0.039
+    },
+    "Accuracy": {
+      "mean": 0.8963875205254513,
+      "population_sd": 0.054584797912285994,
+      "reported_mean_3dp": 0.896,
+      "reported_population_sd_3dp": 0.055
+    },
+    "Precision": {
+      "mean": 0.9287476266423635,
+      "population_sd": 0.049349537452577544,
+      "reported_mean_3dp": 0.929,
+      "reported_population_sd_3dp": 0.049
+    },
+    "Recall": {
+      "mean": 0.9271428571428572,
+      "population_sd": 0.044482410088216164,
+      "reported_mean_3dp": 0.927,
+      "reported_population_sd_3dp": 0.044
+    },
+    "Specificity": {
+      "mean": 0.8194444444444444,
+      "population_sd": 0.12769723709673567,
+      "reported_mean_3dp": 0.819,
+      "reported_population_sd_3dp": 0.128
+    },
+    "F1": {
+      "mean": 0.9271728625634947,
+      "population_sd": 0.03832559555608914,
+      "reported_mean_3dp": 0.927,
+      "reported_population_sd_3dp": 0.038
+    }
+  },
+  "prediction_aggregation": {
+    "method": "mean probability across cross-validation estimators",
+    "estimator_count": 15,
+    "classification_threshold": 0.5
+  },
+  "external_positive_reference": {
+    "n": 126,
+    "predicted_positive": 114,
+    "positive_rate": 0.9047619047619048,
+    "mean_probability": 0.8541410934744267
+  },
+  "crucian_carp_candidates": {
+    "n": 50,
+    "predicted_positive": 47,
+    "positive_rate": 0.94,
+    "mean_probability": 0.8395688888888888
+  },
+  "feature_importance_model": "random forest fitted to all 142 training peptides",
+  "software": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3"
+  }
+}

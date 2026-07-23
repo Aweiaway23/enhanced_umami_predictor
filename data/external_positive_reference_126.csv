@@ -1,0 +1,127 @@
+Sequence,Length,Tier,Source,Evidence,Source_URL
+ELR,3,A,Acetes chinensis,sensory; umami-enhancing peptides,https://pubmed.ncbi.nlm.nih.gov/41033031/
+VEL,3,A,Acetes chinensis,sensory; umami-enhancing peptides,https://pubmed.ncbi.nlm.nih.gov/41033031/
+VEAL,4,A,Acetes chinensis,sensory; umami-enhancing peptides,https://pubmed.ncbi.nlm.nih.gov/41033031/
+ESKIL,5,A,Atlantic cod myosin heavy chain,"sensory + electronic tongue; thresholds 0.427, 0.574 mM",https://pmc.ncbi.nlm.nih.gov/articles/PMC10966902/
+LVDKL,5,A,Atlantic cod myosin heavy chain,"sensory + electronic tongue; thresholds 0.427, 0.574 mM",https://pmc.ncbi.nlm.nih.gov/articles/PMC10966902/
+FTERVQ,6,A,Chicken breast soup,sensory analysis; detection thresholds 0.18–0.91 mmol/L,https://pubmed.ncbi.nlm.nih.gov/37189274/
+GIQKELQF,8,A,Chicken breast soup,sensory analysis; detection thresholds 0.18–0.91 mmol/L,https://pubmed.ncbi.nlm.nih.gov/37189274/
+PKESEKPN,8,A,Chicken breast soup,sensory analysis; detection thresholds 0.18–0.91 mmol/L,https://pubmed.ncbi.nlm.nih.gov/37189274/
+AEEHVEAVN,9,A,Chicken breast soup,sensory analysis; detection thresholds 0.18–0.91 mmol/L,https://pubmed.ncbi.nlm.nih.gov/37189274/
+AEINKILGN,9,A,Chicken breast soup,sensory analysis; detection thresholds 0.18–0.91 mmol/L,https://pubmed.ncbi.nlm.nih.gov/37189274/
+VGNEFVTKG,9,A,Chicken breast soup,sensory analysis; detection thresholds 0.18–0.91 mmol/L,https://pubmed.ncbi.nlm.nih.gov/37189274/
+NNP,3,A,Douchi modeling database known umami; Peanut protein isolate hydrolysate,known thresholds from database/literature used for model; not necessarily novel; sensory; umami thresholds 0.39–1.11 mM and enhancing thresholds,https://pmc.ncbi.nlm.nih.gov/articles/PMC11570484/; https://www.sciencedirect.com/science/article/pii/S0308814618320594
+TESSSE,6,A,Douchi modeling database known umami; Peanut protein isolate hydrolysate,known thresholds from database/literature used for model; not necessarily novel; sensory; umami thresholds 0.39–1.11 mM and enhancing thresholds,https://pmc.ncbi.nlm.nih.gov/articles/PMC11570484/; https://www.sciencedirect.com/science/article/pii/S0308814618320594
+RGENESEEEGAIVT,14,A,Douchi modeling database known umami; Peanut protein isolate hydrolysate,known thresholds from database/literature used for model; not necessarily novel; sensory; umami thresholds 0.39–1.11 mM and enhancing thresholds,https://pmc.ncbi.nlm.nih.gov/articles/PMC11570484/; https://www.sciencedirect.com/science/article/pii/S0308814618320594
+LDDGR,5,A,Fermented bean paste,sensory; umami/enhancing and salt-enhancing,https://pubmed.ncbi.nlm.nih.gov/36814172/
+DALAHK,6,A,Fermented bean paste,sensory; umami/enhancing and salt-enhancing,https://pubmed.ncbi.nlm.nih.gov/36814172/
+GHENQR,6,A,Fermented bean paste,sensory; umami/enhancing and salt-enhancing,https://pubmed.ncbi.nlm.nih.gov/36814172/
+NKHGSGK,7,A,Fermented bean paste,sensory; umami/enhancing and salt-enhancing,https://pubmed.ncbi.nlm.nih.gov/36814172/
+SADETPR,7,A,Fermented bean paste,sensory; umami/enhancing and salt-enhancing,https://pubmed.ncbi.nlm.nih.gov/36814172/
+PKALSAFK,8,A,Fermented bean paste,sensory; umami/enhancing and salt-enhancing,https://pubmed.ncbi.nlm.nih.gov/36814172/
+EIKKAALDANEK,12,A,Fermented bean paste,sensory; umami/enhancing and salt-enhancing,https://pubmed.ncbi.nlm.nih.gov/36814172/
+EFFSNYDTRL,10,A,Fermented grains/wine,sensory; umami-enhancing thresholds,https://www.sciencedirect.com/science/article/pii/S2212429224019679
+EFFSNYGTRV,10,A,Fermented grains/wine,sensory; umami-enhancing thresholds,https://www.sciencedirect.com/science/article/pii/S2212429224019679
+GCWGRGRLCQW,11,A,Fermented grains/wine,sensory; umami-enhancing thresholds,https://www.sciencedirect.com/science/article/pii/S2212429224019679
+ADELF,5,A,Flammulina filiformis,Reported umami or umami-enhancing peptides with sensory support,https://www.sciencedirect.com/science/article/abs/pii/S0308814625038105
+APDNRF,6,A,Flammulina filiformis,Reported umami or umami-enhancing peptides with sensory support,https://www.sciencedirect.com/science/article/abs/pii/S0308814625038105
+FSGLDPR,7,A,Flammulina filiformis,Reported umami or umami-enhancing peptides with sensory support,https://www.sciencedirect.com/science/article/abs/pii/S0308814625038105
+DGFE,4,A,Hericium erinaceus umami-enhancing peptides,synthetic peptides; QDA/sensory thresholds 0.07–0.23 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12537567/
+GDLP,4,A,Hericium erinaceus umami-enhancing peptides,synthetic peptides; QDA/sensory thresholds 0.07–0.23 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12537567/
+GGDLP,5,A,Hericium erinaceus umami-enhancing peptides,synthetic peptides; QDA/sensory thresholds 0.07–0.23 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12537567/
+LDGMA,5,A,Hericium erinaceus umami-enhancing peptides,synthetic peptides; QDA/sensory thresholds 0.07–0.23 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12537567/
+LNFDM,5,A,Hericium erinaceus umami-enhancing peptides,synthetic peptides; QDA/sensory thresholds 0.07–0.23 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12537567/
+WGDAP,5,A,Hericium erinaceus umami-enhancing peptides,synthetic peptides; QDA/sensory thresholds 0.07–0.23 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12537567/
+NPPGDF,6,A,Hericium erinaceus umami-enhancing peptides,synthetic peptides; QDA/sensory thresholds 0.07–0.23 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12537567/
+YGQPDNFK,8,A,Hericium erinaceus umami-enhancing peptides,synthetic peptides; QDA/sensory thresholds 0.07–0.23 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12537567/
+EYPPLGRFA,9,A,Morchella esculenta,"bioinformatics + docking + recognition thresholds 0.43, 0.52 mmol/L",https://pubmed.ncbi.nlm.nih.gov/37709731/
+TVIDAPGHRDFI,12,A,Morchella esculenta,"bioinformatics + docking + recognition thresholds 0.43, 0.52 mmol/L",https://pubmed.ncbi.nlm.nih.gov/37709731/
+ADK,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+DAH,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+DAK,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+DDG,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+DDH,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+DDN,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+DDS,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+DEG,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+DGE,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+DHA,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+DHG,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+DKA,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+DQA,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+EDN,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+EDS,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+EEH,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+ENG,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+EQG,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+KDE,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+NDH,3,A,Natural tripeptide database,electronic tongue + sensory; thresholds 0.137–2.237 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12166769/
+DPWER,5,A,Published umami peptide datasets,Reported umami peptides excluded from model training,
+GLPDP,5,A,Published umami peptide datasets,Reported umami peptides excluded from model training,
+CCNKSV,6,A,Published umami peptide datasets,Reported umami peptides excluded from model training,
+EGTDPW,6,A,Published umami peptide datasets,Reported umami peptides excluded from model training,
+KGRYER,6,A,Published umami peptide datasets,Reported umami peptides excluded from model training,
+LSERYP,6,A,Published umami peptide datasets,Reported umami peptides excluded from model training,
+RPLGNC,6,A,Published umami peptide datasets,Reported umami peptides excluded from model training,
+TLRRRCM,7,A,Published umami peptide datasets,Reported umami peptides excluded from model training,
+LGPDPTGR,8,A,Published umami peptide datasets,Reported umami peptides excluded from model training,
+EEFLK,5,A,Pacific oyster hydrolysates,sensory + electronic tongue; thresholds 0.38–0.55 mg/mL,https://www.sciencedirect.com/science/article/pii/S2213453023001301
+FNKEE,5,A,Pacific oyster hydrolysates,sensory + electronic tongue; thresholds 0.38–0.55 mg/mL,https://www.sciencedirect.com/science/article/pii/S2213453023001301
+FLNQDEEAR,9,A,Pacific oyster hydrolysates,sensory + electronic tongue; thresholds 0.38–0.55 mg/mL,https://www.sciencedirect.com/science/article/pii/S2213453023001301
+DQR,3,A,Peanut protein isolate hydrolysate,sensory; umami thresholds 0.39–1.11 mM and enhancing thresholds,https://www.sciencedirect.com/science/article/pii/S0308814618320594
+EDG,3,A,Peanut protein isolate hydrolysate,sensory; umami thresholds 0.39–1.11 mM and enhancing thresholds,https://www.sciencedirect.com/science/article/pii/S0308814618320594
+EGF,3,A,Peanut protein isolate hydrolysate,sensory; umami thresholds 0.39–1.11 mM and enhancing thresholds,https://www.sciencedirect.com/science/article/pii/S0308814618320594
+LDGF,4,A,Rice bran protein,sensory + electronic tongue; enhanced MSG umami intensity/duration,https://www.sciencedirect.com/science/article/pii/S2590157526003007
+TDPF,4,A,Rice bran protein,sensory + electronic tongue; enhanced MSG umami intensity/duration,https://www.sciencedirect.com/science/article/pii/S2590157526003007
+WGDP,4,A,Rice bran protein,sensory + electronic tongue; enhanced MSG umami intensity/duration,https://www.sciencedirect.com/science/article/pii/S2590157526003007
+DPDWL,5,A,Rice bran protein,sensory + electronic tongue; enhanced MSG umami intensity/duration,https://www.sciencedirect.com/science/article/pii/S2590157526003007
+SEEK,4,A,Ruditapes philippinarum clam peptides,sensory + electronic tongue; omission/addition tests,https://www.sciencedirect.com/science/article/pii/S0308814620323840
+KSAEN,5,A,Ruditapes philippinarum clam peptides,sensory + electronic tongue; omission/addition tests,https://www.sciencedirect.com/science/article/pii/S0308814620323840
+HNESQN,6,A,Ruditapes philippinarum clam peptides,sensory + electronic tongue; omission/addition tests,https://www.sciencedirect.com/science/article/pii/S0308814620323840
+KEMQKN,6,A,Ruditapes philippinarum clam peptides,sensory + electronic tongue; omission/addition tests,https://www.sciencedirect.com/science/article/pii/S0308814620323840
+KGGGGP,6,A,Ruditapes philippinarum clam peptides,sensory + electronic tongue; omission/addition tests,https://www.sciencedirect.com/science/article/pii/S0308814620323840
+TGDPEK,6,A,Ruditapes philippinarum clam peptides,sensory + electronic tongue; omission/addition tests,https://www.sciencedirect.com/science/article/pii/S0308814620323840
+TYLPVH,6,A,Ruditapes philippinarum clam peptides,sensory + electronic tongue; omission/addition tests,https://www.sciencedirect.com/science/article/pii/S0308814620323840
+AGAGPTP,7,A,Ruditapes philippinarum clam peptides,sensory + electronic tongue; omission/addition tests,https://www.sciencedirect.com/science/article/pii/S0308814620323840
+PAATIPE,7,A,Ruditapes philippinarum clam peptides,sensory + electronic tongue; omission/addition tests,https://www.sciencedirect.com/science/article/pii/S0308814620323840
+RGEPNND,7,A,Ruditapes philippinarum clam peptides,sensory + electronic tongue; omission/addition tests,https://www.sciencedirect.com/science/article/pii/S0308814620323840
+GRVSNCAA,8,A,Ruditapes philippinarum clam peptides,sensory + electronic tongue; omission/addition tests,https://www.sciencedirect.com/science/article/pii/S0308814620323840
+QIEELEGK,8,A,Ruditapes philippinarum clam peptides,sensory + electronic tongue; omission/addition tests,https://www.sciencedirect.com/science/article/pii/S0308814620323840
+TDVEQEGD,8,A,Ruditapes philippinarum clam peptides,sensory + electronic tongue; omission/addition tests,https://www.sciencedirect.com/science/article/pii/S0308814620323840
+GPAGPAGPR,9,A,Ruditapes philippinarum clam peptides,sensory + electronic tongue; omission/addition tests,https://www.sciencedirect.com/science/article/pii/S0308814620323840
+GLGDDL,6,A,Russula vinosa umami-enhancing peptides,synthetic peptides; QDA thresholds 0.08–0.15 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12414915/
+SDDGFQ,6,A,Russula vinosa umami-enhancing peptides,synthetic peptides; QDA thresholds 0.08–0.15 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12414915/
+EGPLHDF,7,A,Russula vinosa umami-enhancing peptides,synthetic peptides; QDA thresholds 0.08–0.15 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12414915/
+QGPDNFK,7,A,Russula vinosa umami-enhancing peptides,synthetic peptides; QDA thresholds 0.08–0.15 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12414915/
+APDGLPTGQ,9,A,Russula vinosa umami-enhancing peptides,synthetic peptides; QDA thresholds 0.08–0.15 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12414915/
+LPGQDQWAGR,10,A,Russula vinosa umami-enhancing peptides,synthetic peptides; QDA thresholds 0.08–0.15 mmol/L,https://pmc.ncbi.nlm.nih.gov/articles/PMC12414915/
+YD,2,A,Skipjack tuna meat umami peptides,sensory thresholds; Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC12874611/
+EYF,3,A,Skipjack tuna meat umami peptides,sensory thresholds; Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC12874611/
+DEPY,4,A,Skipjack tuna meat umami peptides,sensory thresholds; Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC12874611/
+DFYE,4,A,Skipjack tuna meat umami peptides,sensory thresholds; Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC12874611/
+EADH,4,A,Skipjack tuna meat umami peptides,sensory thresholds; Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC12874611/
+HAHA,4,A,Skipjack tuna meat umami peptides,sensory thresholds; Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC12874611/
+WYDY,4,A,Skipjack tuna meat umami peptides,sensory thresholds; Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC12874611/
+YDNN,4,A,Skipjack tuna meat umami peptides,sensory thresholds; Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC12874611/
+DFDNA,5,A,Skipjack tuna meat umami peptides,sensory thresholds; Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC12874611/
+DLEAL,5,A,Skipjack tuna meat umami peptides,sensory thresholds; Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC12874611/
+DMDID,5,A,Skipjack tuna meat umami peptides,sensory thresholds; Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC12874611/
+DVPAE,5,A,Skipjack tuna meat umami peptides,sensory thresholds; Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC12874611/
+YDSLP,5,A,Skipjack tuna meat umami peptides,sensory thresholds; Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC12874611/
+QEYGGG,6,A,Skipjack tuna meat umami peptides,sensory thresholds; Table 3,https://pmc.ncbi.nlm.nih.gov/articles/PMC12874611/
+SSW,3,A,Soybean-derived peptides,synthesized peptides; electronic tongue/sensory; text says all four possess umami characteristics,https://pmc.ncbi.nlm.nih.gov/articles/PMC12141843/
+LGPK,4,A,Soybean-derived peptides,synthesized peptides; electronic tongue/sensory; text says all four possess umami characteristics,https://pmc.ncbi.nlm.nih.gov/articles/PMC12141843/
+SHHPR,5,A,Soybean-derived peptides,synthesized peptides; electronic tongue/sensory; text says all four possess umami characteristics,https://pmc.ncbi.nlm.nih.gov/articles/PMC12141843/
+DSWPSL,6,A,Soybean-derived peptides,synthesized peptides; electronic tongue/sensory; text says all four possess umami characteristics,https://pmc.ncbi.nlm.nih.gov/articles/PMC12141843/
+EEF,3,A,Wuding chicken heat-stable peptides,isolated/purified; umami peptides; heat-stable peptides,https://www.sciencedirect.com/science/article/pii/S0308814623016692
+ELY,3,A,Wuding chicken heat-stable peptides,isolated/purified; umami peptides; heat-stable peptides,https://www.sciencedirect.com/science/article/pii/S0308814623016692
+KIDE,4,A,Wuding chicken heat-stable peptides,isolated/purified; umami peptides; heat-stable peptides,https://www.sciencedirect.com/science/article/pii/S0308814623016692
+LELR,4,A,Wuding chicken heat-stable peptides,isolated/purified; umami peptides; heat-stable peptides,https://www.sciencedirect.com/science/article/pii/S0308814623016692
+DDALR,5,A,Wuding chicken heat-stable peptides,isolated/purified; umami peptides; heat-stable peptides,https://www.sciencedirect.com/science/article/pii/S0308814623016692
+EDQVF,5,A,Wuding chicken heat-stable peptides,isolated/purified; umami peptides; heat-stable peptides,https://www.sciencedirect.com/science/article/pii/S0308814623016692
+KAELE,5,A,Wuding chicken heat-stable peptides,isolated/purified; umami peptides; heat-stable peptides,https://www.sciencedirect.com/science/article/pii/S0308814623016692
+LEEEL,5,A,Wuding chicken heat-stable peptides,isolated/purified; umami peptides; heat-stable peptides,https://www.sciencedirect.com/science/article/pii/S0308814623016692
+PSIDD,5,A,Wuding chicken heat-stable peptides,isolated/purified; umami peptides; heat-stable peptides,https://www.sciencedirect.com/science/article/pii/S0308814623016692
+LDDALR,6,A,Wuding chicken heat-stable peptides,isolated/purified; umami peptides; heat-stable peptides,https://www.sciencedirect.com/science/article/pii/S0308814623016692
+HEEGKIL,7,A,Wuding chicken heat-stable peptides,isolated/purified; umami peptides; heat-stable peptides,https://www.sciencedirect.com/science/article/pii/S0308814623016692
+HLEEEIK,7,A,Wuding chicken heat-stable peptides,isolated/purified; umami peptides; heat-stable peptides,https://www.sciencedirect.com/science/article/pii/S0308814623016692

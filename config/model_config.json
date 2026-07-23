@@ -1,0 +1,37 @@
+{
+  "model": "RandomForestClassifier",
+  "feature_count": 150,
+  "classification_threshold": 0.5,
+  "training_samples": {
+    "positive": 101,
+    "negative": 41,
+    "total": 142
+  },
+  "hyperparameters": {
+    "n_estimators": 300,
+    "criterion": "gini",
+    "max_depth": null,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt",
+    "bootstrap": true,
+    "class_weight": "balanced",
+    "n_jobs": -1,
+    "random_state": 42
+  },
+  "cross_validation": {
+    "method": "RepeatedStratifiedKFold",
+    "n_splits": 5,
+    "n_repeats": 3,
+    "random_state": 42,
+    "test_fold_count": 15,
+    "standard_deviation": "population standard deviation across 15 held-out test folds"
+  },
+  "external_prediction": {
+    "method": "arithmetic mean of probabilities from the 15 cross-validation estimators",
+    "classification_threshold": 0.5
+  },
+  "feature_importance": {
+    "method": "impurity-based importance from a random forest fitted to all 142 training peptides"
+  }
+}
